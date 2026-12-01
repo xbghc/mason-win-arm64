@@ -9,7 +9,7 @@
   },
   "shfmt": {
     "repo": "mvdan/sh",
-    "version": "v3.14.1",
+    "version": "v3.15.0",
     "artifact": "shfmt-{version}-win-arm64.zip",
     "purl_prefix": "pkg:generic/mvdan/sh",
     "win_x64_file": "shfmt.exe",
